@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML</title>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <ul>
+            <li>Home</li>
+            <li>Tags</li>
+            <li>Task</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Learn HTML by Live Examples</h1>
+        <p>
+            This page contains **live examples** of all HTML essentials, proving that mastering basic tags
+            is the *foundation* of web development.
+        </p>
+        <button>Get Started</button>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Section: Text & Formatting -->
+        <section>
+            <h2>3. Text & Formatting Elements</h2>
+
+            <h3>Basic Text Structure</h3>
+            <p>
+                This is a standard paragraph ( p ). We can emphasize words by making them 
+                <b>bold</b> <br> using the &lt; b &gt; tag,or show text in <i> italic</i> using the &lt; i &gt; tag.
+            </p>
+
+            <p>Here is a line break:<br>The text continues on a new line.</p>
+            <hr>
+            <h3>Quotations and Code</h3>
+            <p>
+                The <b>&lt;blockquote&gt;</b> tag is perfect for long quotations from another source.
+                It <br> ensures semantic correctness.
+            </p>
+
+            <p>To display inline code, use the <code> <mark> console.log("Hello HTML!");</mark></code> tag.</p>
+        </section>
+
+        <!-- Section: Lists -->
+        <section>
+            <h2>4. List Examples</h2>
+
+            <h3>Unordered List (&lt;ul&gt;)</h3>
+            <ul>
+                <li>HTML: Structure</li>
+                <li>CSS: Style</li>
+                <li>JavaScript: Behavior</li>
+            </ul>
+
+            <h3>Ordered List (&lt;ol&gt;)</h3>
+            <ol>
+                <li>Plan Structure</li>
+                <li>Write Markup</li>
+                <li>Apply Styles</li>
+            </ol>
+
+            <h3>Description List (&lt;dl&gt;)</h3>
+            <dl>
+                <dt>HTTP</dt>
+                <dd>Hypertext Transfer Protocol.</dd>
+
+                <dt>SEO</dt>
+                <dd>Search Engine Optimization.</dd>
+            </dl>
+        </section>
+
+        <!-- Section: Links & Media -->
+        <section>
+            <h2>5. Links and 8. Media</h2>
+
+            <h3>Standard Image:</h3>
+            <p>HTML</p>
+
+            <h3>Link Examples:</h3>
+            <p>External: </p>
+            <a href="https://developer.mozilla.org/en-US/">Visit MDN Docs</a>
+            <p>Image Link:</p>
+            <button>Click Me</button>
+
+            <h3>Media Embeds</h3>
+            <p>Audio Player (&lt;audio&gt;):</p>
+            <audio src="aud.mp3" controls></audio>
+
+            <p>Video Player (&lt;video&gt;):</p>
+            <video src="https://www.youtube.com/watch?v=d9MyW72ELq0" controls></video>
+
+            <p>External Iframe:</p>
+            <iframe></iframe>
+        </section>
+
+        <!-- Section: Table Example -->
+        <section>
+            <h2>6. Table Example</h2>
+
+            <table border="1">
+                <tr>
+                    <th>Tag Name</th>
+                    <th>Category</th>
+                    <th>Required?</th>
+                </tr>
+                <tr>
+                    <td>&lt;head&gt;</td>
+                    <td>Metadata</td>
+                    <td>Yes</td>
+                </tr>
+                <tr>
+                    <td>&lt;nav&gt;</td>
+                    <td>Semantic Layout</td>
+                    <td>No</td>
+                </tr>
+                <tr>
+                    <td>&lt;td&gt;</td>
+                    <td>Table Content</td>
+                    <td>Yes (in &lt;tr&gt;)</td>
+                </tr>
+            </table>
+
+            <p>This table demonstrates proper usage of all table tags.</p>
+        </section>
+
+        <!-- Section 9 (Now above 7) -->
+        <section>
+            <h2>9. Article & Aside Usage</h2>
+            <p>
+                This <b>**&lt;article&gt;**</b> element <br> (simulated here) defines <br> independent, self-contained <br> content,
+                like a blog post or news <br> story. </p>
+            <hr>
+            <p>
+                This surrounding area is the <b>&lt;aside&gt;</b> <br> tag, meant for content related to 
+                the <br> main content but separate, like an ad or <br> a glossary. </p>
+        </section>
+
+        <!-- Section 7 (Form) under Section 9) -->
+        <section>
+            <h2>7. Live Form Example</h2>
+
+            <form>
+                <label>Full Name:</label><br>
+                <input type="text" placeholder="Youssef"><br><br>
+
+                <label>Email:</label><br>
+                <input type="email" placeholder="example@domain.com"><br><br>
+
+                <label>Select Topic:</label><br>
+                <select>
+                    <option>-- Choose Topic --</option>
+                    <option>HTML</option>
+                    <option>CSS</option>
+                    <option>JavaScript</option>
+                </select><br><br>
+
+                <label>Your Message:</label><br>
+                <textarea placeholder="Type your message here..."></textarea><br><br>
+
+                <input type="submit" value="Send Feedback">
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p> 2025 HTML Tags Playground. Created by Youssef — HTML Practice Page</p>
+    </footer>
+
+</body>
+</html>
